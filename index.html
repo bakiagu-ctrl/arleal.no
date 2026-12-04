@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arleal AS</title>
+<meta name="description" content="Arleal AS, organisasjonsnummer 934 556 534.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232f5d50'/><text x='16' y='23' font-size='19' font-family='Arial,sans-serif' font-weight='700' fill='%23eef0ec' text-anchor='middle'>A</text></svg>">
+<style>
+  :root {
+    --bg: #eef0ec; --fg: #1b2521; --muted: #5f6c66; --accent: #2f5d50;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121815; --fg: #e5ebe7; --muted: #94a29b; --accent: #8fbfae; color-scheme: dark; }
+  }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font);
+    display: flex; align-items: flex-end;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    box-sizing: border-box;
+  }
+  main {
+    width: 100%; max-width: 1200px; margin: 0 auto;
+    padding-block: clamp(48px, 14vh, 160px);
+    display: grid; gap: clamp(20px, 3vw, 32px);
+  }
+  h1 {
+    margin: 0; font-weight: 700; letter-spacing: -0.035em; line-height: 0.95;
+    font-size: clamp(3.25rem, 13vw, 9.5rem);
+  }
+  dl {
+    margin: 0; display: flex; flex-wrap: wrap; gap: 12px 48px;
+    border-top: 2px solid var(--accent); padding-top: 20px;
+  }
+  dl div { display: grid; gap: 4px; }
+  dt {
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  dd { margin: 0; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Arleal AS</h1>
+  <dl>
+    <div><dt>Org.nr.</dt><dd>934 556 534</dd></div>
+    <div><dt>E-post</dt><dd><a href="mailto:baag@arleal.no">baag@arleal.no</a></dd></div>
+  </dl>
+</main>
+</body>
+</html>
